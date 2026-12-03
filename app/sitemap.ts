@@ -1,0 +1,5 @@
+import type { MetadataRoute } from "next";
+export const dynamic = "force-static";
+export default function sitemap(): MetadataRoute.Sitemap {
+  return [{ url: "https://frenzlyss-sketch.github.io/severny-kontur/", lastModified: new Date("2026-12-03") }];
+}
