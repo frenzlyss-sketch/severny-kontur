@@ -1,0 +1,9 @@
+:HL["/severny-kontur/_next/static/chunks/2oa8c3achevq4.css","style"]
+:HL["/severny-kontur/_next/static/media/276a8f4fe816cb6b-s.p.2v2sz4qlut9s1.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/severny-kontur/_next/static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/severny-kontur/_next/static/media/90bfca24981de995-s.p.0izitdbyxo4j2.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/severny-kontur/_next/static/media/9d036f80216c14ee-s.p.3u4lli0-axodc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/severny-kontur/_next/static/media/b0e156020fd1d73f-s.p.3jppgd0xzx-0d.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/severny-kontur/_next/static/media/f462257512209772-s.p.39pl-v7c3qrze.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"ibQj3wfXPO2RS-p9km3xe","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
