@@ -24,8 +24,8 @@ export default function HeaderNav() {
 
   return (
     <header className="sticky top-0 z-40 bg-[#F5F3EE]/95 backdrop-blur-md border-b border-[#D6D1C5]">
-      <div className="max-w-[1380px] mx-auto px-5 sm:px-8 lg:px-10 h-20 flex items-center justify-between gap-4">
-        <a href="#top" className="flex items-center gap-3 shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#2F5D46]">
+      <div className="max-w-[1380px] mx-auto px-5 sm:px-6 lg:px-7 xl:px-10 h-20 flex items-center justify-between gap-3 xl:gap-4">
+        <a href="#top" className="flex items-center gap-2.5 xl:gap-3 shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#2F5D46]">
           <svg
             aria-hidden="true"
             viewBox="0 0 36 36"
@@ -38,7 +38,7 @@ export default function HeaderNav() {
             <rect x="16" y="21" width="4" height="6" fill="#9E5A35" />
           </svg>
           <div className="leading-none">
-            <span className="font-display text-base sm:text-lg font-semibold tracking-tight text-[#1C201B] whitespace-nowrap block">
+            <span className="font-display text-base xl:text-lg font-semibold tracking-tight text-[#1C201B] whitespace-nowrap block">
               Северный Контур
             </span>
             <span className="text-[11px] text-[#525951] whitespace-nowrap block mt-0.5">
@@ -47,33 +47,33 @@ export default function HeaderNav() {
           </div>
         </a>
 
-        <nav aria-label="Основная навигация" className="hidden lg:flex items-center gap-6 xl:gap-8">
+        <nav aria-label="Основная навигация" className="hidden lg:flex items-center gap-3.5 xl:gap-8">
           {NAV_LINKS.map((link) => (
             <a
               key={link.href}
               href={link.href}
-              className="text-sm font-medium text-[#525951] hover:text-[#1C201B] transition-colors whitespace-nowrap py-2 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#2F5D46]"
+              className="text-[13px] xl:text-sm font-medium text-[#525951] hover:text-[#1C201B] transition-colors whitespace-nowrap py-2 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#2F5D46]"
             >
               {link.label}
             </a>
           ))}
         </nav>
 
-        <div className="hidden md:flex items-center gap-4 shrink-0">
+        <div className="hidden md:flex items-center gap-3 xl:gap-4 shrink-0">
           <a
             href="tel:+79019500988"
-            className="inline-flex items-center gap-2 text-sm font-semibold tabular-nums text-[#1C201B] hover:text-[#2F5D46] transition-colors whitespace-nowrap py-2"
+            className="inline-flex items-center gap-1.5 xl:gap-2 text-[13px] xl:text-sm font-semibold tabular-nums text-[#1C201B] hover:text-[#2F5D46] transition-colors whitespace-nowrap py-2"
           >
-            <Phone className="w-4 h-4 text-[#9E5A35]" />
+            <Phone className="w-3.5 h-3.5 xl:w-4 xl:h-4 text-[#9E5A35] shrink-0" />
             +7 (901) 950-09-88
           </a>
           <a
             href="https://t.me/lrlllq"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-5 py-2.5 min-h-[44px] rounded-[4px] bg-[#2F5D46] text-white text-sm font-medium hover:bg-[#234735] transition-colors whitespace-nowrap focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#2F5D46]"
+            className="inline-flex items-center gap-1.5 xl:gap-2 px-3.5 xl:px-5 py-2.5 min-h-[44px] rounded-[4px] bg-[#2F5D46] text-white text-[13px] xl:text-sm font-medium hover:bg-[#234735] transition-colors whitespace-nowrap focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#2F5D46]"
           >
-            <Send className="w-3.5 h-3.5" />
+            <Send className="w-3.5 h-3.5 shrink-0" />
             Telegram @lrlllq
           </a>
         </div>

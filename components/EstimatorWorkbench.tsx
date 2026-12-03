@@ -272,6 +272,7 @@ export default function EstimatorWorkbench({ onApplyPreset }: EstimatorProps) {
                   alt={activeArch.label}
                   width={1376}
                   height={768}
+                  loading="eager"
                   sizes="(max-width: 1024px) 100vw, 40vw"
                   className="w-full h-full object-cover"
                 />

@@ -80,7 +80,7 @@ export default function SevernyKonturShowcase() {
                       </a>
                     </div>
 
-                    <div className="pt-4 border-t border-[#D6D1C5] grid grid-cols-3 gap-4 text-sm">
+                    <div className="pt-4 border-t border-[#D6D1C5] grid grid-cols-2 sm:grid-cols-3 gap-4 text-sm">
                       <div>
                         <span className="font-semibold text-[#1C201B] tabular-nums block">от 36 500 руб.</span>
                         <span className="text-xs text-[#525951]">за м2 контура</span>
@@ -89,10 +89,10 @@ export default function SevernyKonturShowcase() {
                         <span className="font-semibold text-[#1C201B] tabular-nums block">250 мм</span>
                         <span className="text-xs text-[#525951]">зимнее утепление</span>
                       </div>
-                      <div>
+                      <div className="col-span-2 sm:col-span-1">
                         <a
                           href="tel:+79019500988"
-                          className="font-semibold text-[#9E5A35] hover:underline tabular-nums block"
+                          className="font-semibold text-[#9E5A35] hover:underline tabular-nums whitespace-nowrap block"
                         >
                           +7 (901) 950-09-88
                         </a>
@@ -194,6 +194,7 @@ export default function SevernyKonturShowcase() {
                             alt={project.alt}
                             width={1376}
                             height={768}
+                            loading="eager"
                             sizes="(max-width: 768px) 100vw, 33vw"
                             className="w-full h-full object-cover transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.035]"
                           />
@@ -315,6 +316,7 @@ export default function SevernyKonturShowcase() {
                         alt={cs.alt}
                         width={1376}
                         height={768}
+                        loading="eager"
                         sizes="(max-width: 1024px) 100vw, 42vw"
                         className="w-full h-full object-cover"
                       />
