@@ -9,7 +9,7 @@ import EstimatorWorkbench from "@/components/EstimatorWorkbench";
 import TechnicalSpecsAndFaq from "@/components/TechnicalSpecsAndFaq";
 import { CASE_STUDIES, ENGINEERING_PILLARS, PROJECTS_CATALOG } from "@/data/architecture";
 
-const asset = (p: string) => `${process.env.NEXT_PUBLIC_BASE_PATH || ""}${p}`;
+const asset = (p: string) => `${(process.env.NEXT_PUBLIC_BASE_PATH || "").trim()}${p}`;
 
 const CATEGORIES = ["Все проекты", "Дома ПМЖ", "Бани и СПА", "Компактные"] as const;
 

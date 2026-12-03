@@ -5,7 +5,7 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 import { ArrowUpRight, Check, Ruler, ShieldCheck } from "lucide-react";
 
-const asset = (p: string) => `${process.env.NEXT_PUBLIC_BASE_PATH || ""}${p}`;
+const asset = (p: string) => `${(process.env.NEXT_PUBLIC_BASE_PATH || "").trim()}${p}`;
 
 const BUILD_TYPES = [
   { id: "house", label: "Каркасный дом ПМЖ", rateWarm: 36500, rateTurnkey: 52500, minArea: 70, maxArea: 220, defaultArea: 120 },
